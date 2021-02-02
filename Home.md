@@ -43,7 +43,28 @@ I would like a drag and drop feature where the user can interact with the applic
    
    ![Database Schema](https://github.com/Scain3/sew_me_capstone/blob/main/sew_me_db_model.png)
 
-**Design References**
+**Planned Routes**
+
+- Home ('/')
+- Login ('/log-in')
+- Profile Page('/profile-page')
+- Register ('/register')
+- Search ('/search')
+- Single Pattern ('/pattern/:id')
+- Single Fabric ('/fabric/:id')
+- Tailor Page ('/tailor-me')
+- Cart ('/cart')
+- Add Inspiration ('/add-inspiration')
+- Story ('/get-inspired')
+
+** Technologies **
+- Drag and Drop React Library
+- Javascript
+- Express
+- Sequelize
+- Pogresql
+- React
+- Redux
 
   
 
