@@ -19,6 +19,6 @@ I would like a drag and drop feature where the user can interact with the applic
 
 Database Schema:
    
-    ![Database Schema](https://github.com/Scain3/sew_me_capstone/blob/main/Screen%20Shot%202021-02-02%20at%2012.35.36%20PM%20(2).png)
+   ![Database Schema](https://github.com/Scain3/sew_me_capstone/blob/main/sew_me_db_model.png)
 
 
