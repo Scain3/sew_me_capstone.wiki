@@ -17,8 +17,12 @@ I would like a drag and drop feature where the user can interact with the applic
 - Cart
   1. Any user should be able to add an item to the cart
 
-Database Schema:
+**Database Schema**
    
    ![Database Schema](https://github.com/Scain3/sew_me_capstone/blob/main/sew_me_db_model.png)
+
+**Design References**
+
+  ![Design Reference](https://github.com/Scain3/sew_me_capstone/blob/main/sew_me.drawio)
 
 
