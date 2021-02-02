@@ -41,7 +41,7 @@ I would like a drag and drop feature where the user can interact with the applic
  
 **Database Schema**
    
-   ![Database Schema](https://github.com/Scain3/sew_me_capstone/blob/main/sew_me_db_model.png)
+  ![Database Schema](https://github.com/Scain3/sew_me_capstone/blob/main/new_sew_me_db.png)
 
 **Planned Routes**
 
