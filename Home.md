@@ -6,15 +6,15 @@ Stretch Goal:
 I would like a drag and drop feature where the user can interact with the application like playing with a paper doll where the user can put the clothes on an avatar and change the color to the fabric color that they picked out so they can visualize what the clothes may look like on them.
 
 **Feature List:**
--Address
+- Address
   1. A logged-in user should be able to update their address.
--Measurements
+- Measurements
   1. A logged-in user should be able to update their measurements.
--Fabric
+- Fabric
   1. Any user should be able to purchase patterns.
--Pattern
+- Pattern
   1. Any user should be able to purchase fabric.
--Cart
+- Cart
   1. Any user should be able to add an item to the cart
 
 Database Schema:
